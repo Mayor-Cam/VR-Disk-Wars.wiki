@@ -18,4 +18,4 @@ Alaijah Moses: 3D Modeling
 
 --------------------------------------------------------------------------------------------------------------------------
 
-[Back to Main Page](https://github.com/Mayor-Cam/VR-Disk-Wars/wik)
+[Back to Main Page](https://github.com/Mayor-Cam/VR-Disk-Wars/wiki)
