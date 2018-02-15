@@ -1,13 +1,13 @@
 ![](https://i.imgur.com/OJ1ddpC.jpg)
 
-#**Welcome to the Disk Wars VR wiki!**#
+# **Welcome to the Disk Wars VR wiki!**
 
 This Wiki details the gameplay, story, mechanics, concept art, music, and other design aspects of Disk Wars VR.
 
 Disk Wars VR is being developed as a senior capstone project for the Digital Media minor offered at Louisiana State University. The project is a collaboration of Jonah Knickles, Cameron Moore, Alaijah Moses, Patrick Richardson, and Matthew Spedale for Dr. De Souza's EE4859 class, offered in the Spring 2018 semester. 
 
 
-###**Table of Contents:**#
+## **Table of Contents:**
 
 [Gameplay](https://github.com/Mayor-Cam/VR-Disk-Wars/wiki/Gameplay)   (Covers gameplay mechanics, controls, objectives, etc.)
 
