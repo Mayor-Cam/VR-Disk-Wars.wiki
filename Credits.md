@@ -4,7 +4,7 @@ This page lists the credits of those who contributed to the Disk Wars VR project
 
 --------------------------------------------------------------------------------------------------------------------------
 
-###**Credits:**
+# **Credits:**
 
 [Jonah Knickles](https://github.com/jknick1): Programmer (Level Design, Gameplay)
 
